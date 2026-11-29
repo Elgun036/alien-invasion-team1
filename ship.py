@@ -11,7 +11,7 @@ class Ship:
         self.screen_rect = self.screen.get_rect()
 
         self.image = pygame.Surface((60, 45))
-        self.image.fill((40, 120, 220))
+        self.image.fill((30, 100, 200))
         self.rect = self.image.get_rect()
 
         self.rect.midbottom = self.screen_rect.midbottom
